@@ -148,7 +148,7 @@ export const siteContent = {
       name: "Durga Puja",
       description:
         "The autumnal celebration of the Mother Goddess's victory over evil. Five days of intricate artistry, rhythmic dhaak beats, and joyous cultural gatherings.",
-      image: "/assets/idols/dg.jpeg",
+      image: "/assets/gallery/dg.jpeg",
     },
     {
       name: "Kali Puja ",
@@ -304,22 +304,75 @@ export const siteContent = {
 
   pujaOfferings: [
     {
-      name: "Daily Puja",
-      price: "₹251",
+      name: "Amavasya Puja",
+      price: "₹1100",
       description:
         "Includes daily morning pushpanjali and offering of sweets in your name.",
     },
     {
-      name: "Special Sankalp",
-      price: "₹501",
+      name: "Amavasya Bhog Puja",
+      price: "₹2100",
       description:
-        "Special prayer performed on birth anniversaries, weddings, or specific occasions.",
+        "Bhog during Amavasya offered to Maa Kali, distributed as prasad.",
     },
     {
-      name: "Bhog Offering",
-      price: "₹1,101",
+      name: " Monthly Bhog Offering",
+      price: "₹2501",
       description:
-        "Full noon Bhog (Anna Bhog) offered to Maa Kali, distributed as prasad.",
+        "Full Month (Anna Bhog) offered to Maa Kali, distributed as prasad.",
+    },
+    {
+      name: " Yearly Bhog Offering",
+      price: "₹30,000",
+      description:
+        "Full Year (Anna Bhog) offered to Maa Kali, distributed as prasad.",
+    },
+
+    {
+      name: "Namkaran",
+      price: "₹501",
+      description:
+        "Rituals and prayers offered for Name ceremony of New Born. ",
+    },
+    {
+      name: "Annaprasan",
+      price: "₹551",
+      description: "Special prayer performed for first Rice offering to Child.",
+    },
+    {
+      name: "Upanayan",
+      price: "₹251",
+      description: "Sacred Thread Ceremony",
+    },
+    {
+      name: " Vahana Puja (2-wheeler)",
+      price: "₹201",
+      description:
+        "Includes daily morning pushpanjali and offering of sweets in your name.",
+    },
+    {
+      name: "Vahana Puja (4-wheeler)",
+      price: "₹501",
+      description:
+        "Includes daily morning pushpanjali and offering of sweets in your name.",
+    },
+    {
+      name: "Birthday",
+      price: "₹501",
+      description: "Special prayer performed on birth anniversaries",
+    },
+
+    {
+      name: "Funeral Ceremony",
+      price: "₹2100",
+      description:
+        "Includes daily morning pushpanjali and offering of sweets in your name.",
+    },
+    {
+      name: "Kirtan/Others",
+      price: "₹2100",
+      description:
+        "Includes daily morning pushpanjali and offering of sweets in your name.",
     },
   ],
 

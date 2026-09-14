@@ -6,7 +6,11 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 interface GalleryItem {
   image: string;
   title: string;
-  category: "Temple Deities" | "Pujas & Rituals" | "Culture & Celebrations" | "Community Events";
+  category:
+    | "Temple Deities"
+    | "Pujas & Rituals"
+    | "Culture & Celebrations"
+    | "Community Events";
 }
 
 const ALL_CATEGORIES = [
@@ -20,8 +24,11 @@ const ALL_CATEGORIES = [
 type CategoryFilter = (typeof ALL_CATEGORIES)[number];
 
 export default function GalleryPage() {
-  const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>("All");
-  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(null);
+  const [selectedCategory, setSelectedCategory] =
+    useState<CategoryFilter>("All");
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
+    null,
+  );
 
   const galleryItems: GalleryItem[] = [
     // 1. Temple Deities & Darshan
@@ -105,6 +112,11 @@ export default function GalleryPage() {
       title: "Basanti Durga Darshan",
       category: "Temple Deities",
     },
+    {
+      image: "/assets/idols/dg.jpeg",
+      title: "Durga Darshan",
+      category: "Temple Deities",
+    },
 
     // 2. Pujas & Rituals
     {
@@ -115,6 +127,11 @@ export default function GalleryPage() {
     {
       image: "/assets/gallery/puja.jpg",
       title: "Sacred Temple Evening Puja",
+      category: "Pujas & Rituals",
+    },
+    {
+      image: "/assets/gallery/ev.jpeg",
+      title: "Sidur Khela",
       category: "Pujas & Rituals",
     },
 
@@ -132,6 +149,11 @@ export default function GalleryPage() {
     {
       image: "/assets/gallery/cd2.jpg",
       title: "Devotional Dance Performance",
+      category: "Culture & Celebrations",
+    },
+    {
+      image: "/assets/gallery/ev-2.jpeg",
+      title: "Group Dance Performance",
       category: "Culture & Celebrations",
     },
     {
@@ -202,13 +224,13 @@ export default function GalleryPage() {
   // Handle navigation
   const handlePrev = useCallback(() => {
     setSelectedImageIndex((prev) =>
-      prev !== null && prev > 0 ? prev - 1 : filteredItems.length - 1
+      prev !== null && prev > 0 ? prev - 1 : filteredItems.length - 1,
     );
   }, [filteredItems.length]);
 
   const handleNext = useCallback(() => {
     setSelectedImageIndex((prev) =>
-      prev !== null && prev < filteredItems.length - 1 ? prev + 1 : 0
+      prev !== null && prev < filteredItems.length - 1 ? prev + 1 : 0,
     );
   }, [filteredItems.length]);
 
@@ -424,4 +446,3 @@ export default function GalleryPage() {
     </div>
   );
 }
-
