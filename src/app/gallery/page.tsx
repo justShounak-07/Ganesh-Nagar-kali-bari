@@ -330,7 +330,7 @@ export default function GalleryPage() {
               />
 
               {/* Hover Overlay with Gradient and Title */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-between p-4 z-10">
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-between p-4 z-10">
                 {/* Top Action Icon */}
                 <div className="flex justify-end">
                   <span className="bg-black/50 text-white p-1.5 rounded-full backdrop-blur-xs shadow-sm">
