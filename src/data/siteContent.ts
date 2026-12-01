@@ -40,7 +40,7 @@ export const siteContent = {
 
   contact: {
     phone: "+91 9015119547",
-    email: "info@ganeshnagarkalibari.org",
+    email: "secretarygnkb@gmail.com",
     address: "D-158-A,Ganesh Nagar Pandav Nagar complex Delhi-110092",
     directionsUrl:
       "https://www.google.com/maps/dir/28.6190808,77.2830489/Ganesh+nagar+pandav+nagar,+E+block,+Ganesh+Nagar,+J78J%2BWX3,+Block+S,+Pandav+Nagar,Shivangi+House+no+E+-137+street+5,+92,+N+Pandav+Nagar,+near+Akshardham+Road,+Delhi,+New+Delhi,+Delhi+110092/@28.6202547,77.282024,20.44z/data=!4m10!4m9!1m1!4e1!1m5!1m1!1s0x390ce30006a28d37:0xe0cfe85c7760777d!2m2!1d77.282057!2d28.6203429!3e2?entry=ttu&g_ep=EgoyMDI2MDgyNi4wIKXMDSoASAFQAw%3D%3D",

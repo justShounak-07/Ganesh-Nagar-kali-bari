@@ -313,7 +313,7 @@ export default function GalleryPage() {
       </section>
 
       {/* Automatic Masonry Grid Layout - Automatically flows images of any size & count */}
-      <section className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-6 space-y-6 [column-fill:_balance]">
+      <section className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-6 space-y-6 [column-fill:balance]">
         {filteredItems.map((item, index) => (
           <div
             key={item.image + index}

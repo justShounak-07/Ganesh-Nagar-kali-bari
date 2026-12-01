@@ -86,7 +86,8 @@ export default function DonatePage() {
         </div>
       </section>
 
-      <section className="pt-2">
+      {/* UPCOMING .. 80 G UPDATE INFO */}
+      {/* <section className="pt-2">
         <div className="px-4 rounded-lg bg-surface-container-low text-center max-w-8xl mx-auto shadow-amber-100 animate-border-run">
           <p className="font-sans text-sm md:text-base font-bold text-on-surface-variant leading-relaxed">
             <span className="font-sans font-extrabold text-primary mr-1 text-base">
@@ -102,7 +103,7 @@ export default function DonatePage() {
             deduction.
           </p>
         </div>
-      </section>
+      </section> */}
 
       {/* Main Two-Column Payment & Form Grid */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
