@@ -48,7 +48,7 @@ export const TopNavBar: React.FC = () => {
 
   return (
     <nav className="sticky top-0 z-50 w-full border-b border-outline-variant bg-surface/95 backdrop-blur-md transition-all duration-300">
-      <div className="flex w-full items-center justify-between gap-6 px-4 py-2 md:px-8">
+      <div className="relative z-20 flex w-full items-center justify-between gap-6 px-4 py-2 md:px-8">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-4 font-display text-lg md:text-xl font-bold text-primary transition-colors hover:text-secondary">
           <div className="relative w-20 h-8 flex-shrink-0">
@@ -158,8 +158,8 @@ export const TopNavBar: React.FC = () => {
 
       {/* Mobile Drawer Overlay (as vertical list) */}
       {mobileMenuOpen && (
-        <div className="xl:hidden fixed inset-x-0 top-[64px] bottom-0 w-full bg-surface border-t border-outline-variant z-40 overflow-y-auto px-margin-mobile py-8 flex flex-col justify-between shadow-2xl animate-in slide-in-from-top duration-300">
-          <ul className="flex flex-col gap-6">
+        <div className="xl:hidden absolute left-0 right-0 top-full w-full max-h-[calc(100dvh-3.5rem)] bg-surface border-t border-outline-variant z-10 overflow-y-auto px-margin-mobile pt-8 pb-6 flex flex-col justify-between shadow-2xl">
+          <ul className="flex flex-col gap-3.5">
             {navLinks.map((link) => {
               if (link.hasDropdown) {
                 const isSubActive = link.subsections?.some(
@@ -176,7 +176,7 @@ export const TopNavBar: React.FC = () => {
                 return (
                   <li
                     key={link.name}
-                    className="border-b border-outline-variant/30 pb-4"
+                    className="border-b border-outline-variant/30 pb-3"
                   >
                     <button
                       onClick={() => setIsOpen(!isOpen)}
@@ -221,7 +221,7 @@ export const TopNavBar: React.FC = () => {
               return (
                 <li
                   key={link.name}
-                  className="border-b border-outline-variant/30 pb-4"
+                  className="border-b border-outline-variant/30 pb-3"
                 >
                   <Link
                     href={link.path}
@@ -236,7 +236,7 @@ export const TopNavBar: React.FC = () => {
             })}
           </ul>
 
-          <div className="mt-8 flex flex-col gap-4">
+          <div className="mt-6 flex flex-col gap-4">
             <Link
               href="/donate"
               className="inline-flex w-full items-center justify-center bg-primary text-on-primary py-3 rounded-default font-sans text-xs font-semibold uppercase tracking-wider text-center hover:bg-primary-container transition-all"
