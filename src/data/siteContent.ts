@@ -181,25 +181,22 @@ export const siteContent = {
       image: "/assets/idols/lx.jpeg",
     },
     {
-      name: "Jagadhatri Puja",
+      name: "Jagatdhatri Puja",
       description:
-        "Reverential worship of Goddess Jagadhatri, the protector of the world. Features gorgeous pandal installations and traditional arati.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuAw1VFUORIpykp840YbbfQi7ztHoOK7Pgf2LTYi9uBmM60dYT1LKE7HYdlpZjDKVvEiFMmvA694X8qBq-lixlUnboKXbSC2zUPoppu8gAwICmlmZ_XLmlcH--7Fi23HYXJ1BRabJvKEPtdEhydVn0S2BBWyCld6KmvNMw12-FlDHJZ8EvrjF0NsN7b-QfJ-SIZ9bZSMjBS-UkNZS6EDjgvNLZawq_9QK_RKvCimWui6dL4ReAw6ox8c",
+        "Reverential worship of Goddess Jagatdhatri, the protector of the world. Features gorgeous pandal installations and traditional arati.",
+      image: "/assets/idols/jagadhatri.jpeg",
     },
     {
       name: "Janmashtami",
       description:
         "Celebrating the birth of Lord Krishna. The temple hall echoes with continuous prayers, devotional chants, and swinging of Bal Gopal.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuAw1VFUORIpykp840YbbfQi7ztHoOK7Pgf2LTYi9uBmM60dYT1LKE7HYdlpZjDKVvEiFMmvA694X8qBq-lixlUnboKXbSC2zUPoppu8gAwICmlmZ_XLmlcH--7Fi23HYXJ1BRabJvKEPtdEhydVn0S2BBWyCld6KmvNMw12-FlDHJZ8EvrjF0NsN7b-QfJ-SIZ9bZSMjBS-UkNZS6EDjgvNLZawq_9QK_RKvCimWui6dL4ReAw6ox8c",
+      image: "/assets/idols/janmashtami.png",
     },
     {
       name: "Bipattarini Puja",
       description:
         "Dedicated to Goddess Bipattarini, who relieves obstacles. Devotees tie sacred red threads representing protection.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuAw1VFUORIpykp840YbbfQi7ztHoOK7Pgf2LTYi9uBmM60dYT1LKE7HYdlpZjDKVvEiFMmvA694X8qBq-lixlUnboKXbSC2zUPoppu8gAwICmlmZ_XLmlcH--7Fi23HYXJ1BRabJvKEPtdEhydVn0S2BBWyCld6KmvNMw12-FlDHJZ8EvrjF0NsN7b-QfJ-SIZ9bZSMjBS-UkNZS6EDjgvNLZawq_9QK_RKvCimWui6dL4ReAw6ox8c",
+      image: "/assets/idols/Bipattarini.png",
     },
     {
       name: "Neel Shasthi",
@@ -277,27 +274,27 @@ export const siteContent = {
 
   templeTimings: {
     darshan: {
-      morning: "6:00 AM – 11:00 AM",
-      evening: "5:00 PM – 9:00 PM",
+      morning: "6:00 AM – 1:00 PM",
+      evening: "7:00 PM – 9:30 PM",
     },
     summer: {
       months: "March – September",
       schedule: [
         { label: "Daily Puja", time: "7:00 AM" },
         { label: "Bhog & Arati", time: "12:00 PM" },
-        { label: "Afternoon Break", time: "12:30 PM – 5:00 PM" },
-        { label: "Evening Arati", time: "7:00 PM – 8:00 PM" },
+        { label: "Afternoon Break", time: "1:00 PM – 4:00 PM" },
+        { label: "Evening Arati", time: "7:00 PM" },
         { label: "Temple Closes", time: "10:00 PM" },
       ],
     },
     winter: {
       months: "November – March",
       schedule: [
-        { label: "Daily Puja", time: "8:30 AM" },
-        { label: "Bhog & Arati", time: "11:20 AM – 11:50 AM" },
-        { label: "Afternoon Break", time: "1:00 PM – 4:30 PM" },
-        { label: "Evening Arati", time: "6:00 PM – 7:00 PM" },
-        { label: "Temple Closes", time: "9:00 PM" },
+        { label: "Daily Puja", time: "8:00 AM" },
+        { label: "Bhog & Arati", time: "12:00 PM" },
+        { label: "Afternoon Break", time: "1:00 PM – 4:00 PM" },
+        { label: "Evening Arati", time: "6:30 PM" },
+        { label: "Temple Closes", time: "9:30 PM" },
       ],
     },
   },

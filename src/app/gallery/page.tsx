@@ -88,6 +88,11 @@ export default function GalleryPage() {
       category: "Temple Deities",
     },
     {
+      image: "/assets/idols/jagadhatri.jpeg",
+      title: "Maa Jagatdhatri Idol",
+      category: "Temple Deities",
+    },
+    {
       image: "/assets/idols/lx.jpeg",
       title: "Maa Lakshmi Kojagari Idol",
       category: "Temple Deities",
